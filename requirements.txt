@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+spacy
+gensim
+textblob
+flask
+requests
+nbformat
+nbconvert
+ipykernel
+reportlab
+python-pptx
+# after installing: python -m spacy download en_core_web_sm

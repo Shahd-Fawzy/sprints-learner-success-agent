@@ -1,0 +1,31 @@
+// Entity-Relationship Diagram (DBML syntax - paste into dbdiagram.io to render)
+Table governorates { governorate_id integer [pk]  governorate_name text [unique] }
+Table cities { city_id integer [pk]  city_name text [unique]  governorate_id integer [ref: > governorates.governorate_id] }
+Table cohorts { cohort_id integer [pk]  cohort_start date [unique] }
+Table learners {
+  learner_id text [pk]
+  city_id integer [ref: > cities.city_id]
+  cohort_id integer [ref: > cohorts.cohort_id]
+  login_days real
+  assignments_submitted real
+  forum_posts real
+  dropped_out integer
+}
+Table modules { module_id integer [pk]  module_name text  sprint_number integer  course_week integer [unique] }
+Table grades {
+  grade_id integer [pk]
+  learner_id text [ref: > learners.learner_id]
+  module_id integer [ref: > modules.module_id]
+  assessment_type text  // quiz | project
+  course_week integer
+  score real
+}
+Table support_tickets {
+  ticket_id integer [pk]
+  learner_id text [ref: > learners.learner_id]
+  module_id integer [ref: > modules.module_id]
+  ticket_text text
+  sentiment_polarity real
+  status text  // open | resolved | escalated
+  created_at date
+}

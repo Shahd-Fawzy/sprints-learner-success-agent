@@ -1,0 +1,466 @@
+{
+  "name": "Sprints Learner Success Agent",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "learner-query",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "n1",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        300
+      ],
+      "webhookId": "sprints-learner-query"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a1",
+              "name": "query",
+              "value": "={{ $json.body.query }}",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "learner_id",
+              "value": "={{ $json.body.learner_id }}",
+              "type": "string"
+            },
+            {
+              "id": "a3",
+              "name": "started_at",
+              "value": "={{ Date.now() }}",
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "n2",
+      "name": "Start timer",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:5001/sentiment",
+        "options": {
+          "timeout": 3000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: $('Start timer').item.json.query }) }}"
+      },
+      "id": "n3",
+      "name": "TextBlob sentiment",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.is_negative }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "n4",
+      "name": "Negative sentiment?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        660,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=http://host.docker.internal:5001/risk/{{ $('Start timer').item.json.learner_id }}",
+        "options": {
+          "timeout": 3000
+        }
+      },
+      "id": "n5",
+      "name": "Risk lookup",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        900,
+        160
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "e1",
+              "name": "route",
+              "value": "escalate_to_human",
+              "type": "string"
+            },
+            {
+              "id": "e2",
+              "name": "priority",
+              "value": "={{ $('Risk lookup').item.json.risk_label === 'High Risk' ? 'high' : 'normal' }}",
+              "type": "string"
+            },
+            {
+              "id": "e3",
+              "name": "reason",
+              "value": "={{ 'sentiment polarity ' + $('TextBlob sentiment').item.json.polarity + ' ' + $('TextBlob sentiment').item.json.distress_cues.join(', ') }}",
+              "type": "string"
+            },
+            {
+              "id": "e4",
+              "name": "answer",
+              "value": "Your message has been passed to a human learner-success operator.",
+              "type": "string"
+            },
+            {
+              "id": "e5",
+              "name": "processing_ms",
+              "value": "={{ Date.now() - $('Start timer').item.json.started_at }}",
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "n6",
+      "name": "Escalation ticket",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1120,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:5001/retrieve",
+        "options": {
+          "timeout": 3000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: $('Start timer').item.json.query, top_k: 2 }) }}"
+      },
+      "id": "n7",
+      "name": "RAG retrieve",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        900,
+        440
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "c2",
+              "leftValue": "={{ $json.best_score }}",
+              "rightValue": 0.35,
+              "operator": {
+                "type": "number",
+                "operation": "gte"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "n8",
+      "name": "Confident match?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1120,
+        440
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "f1",
+              "name": "route",
+              "value": "auto_answer",
+              "type": "string"
+            },
+            {
+              "id": "f2",
+              "name": "priority",
+              "value": "normal",
+              "type": "string"
+            },
+            {
+              "id": "f3",
+              "name": "answer",
+              "value": "={{ $json.answer }}",
+              "type": "string"
+            },
+            {
+              "id": "f4",
+              "name": "entities",
+              "value": "={{ JSON.stringify($json.entities) }}",
+              "type": "string"
+            },
+            {
+              "id": "f5",
+              "name": "processing_ms",
+              "value": "={{ Date.now() - $('Start timer').item.json.started_at }}",
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "n9",
+      "name": "Auto answer",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1340,
+        360
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "g1",
+              "name": "route",
+              "value": "escalate_to_human",
+              "type": "string"
+            },
+            {
+              "id": "g2",
+              "name": "priority",
+              "value": "normal",
+              "type": "string"
+            },
+            {
+              "id": "g3",
+              "name": "reason",
+              "value": "no confident curriculum match",
+              "type": "string"
+            },
+            {
+              "id": "g4",
+              "name": "answer",
+              "value": "Your message has been passed to a human learner-success operator.",
+              "type": "string"
+            },
+            {
+              "id": "g5",
+              "name": "processing_ms",
+              "value": "={{ Date.now() - $('Start timer').item.json.started_at }}",
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "n10",
+      "name": "Low-confidence escalation",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1340,
+        540
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "n11",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1580,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Start timer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Start timer": {
+      "main": [
+        [
+          {
+            "node": "TextBlob sentiment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "TextBlob sentiment": {
+      "main": [
+        [
+          {
+            "node": "Negative sentiment?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Negative sentiment?": {
+      "main": [
+        [
+          {
+            "node": "Risk lookup",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "RAG retrieve",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Risk lookup": {
+      "main": [
+        [
+          {
+            "node": "Escalation ticket",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Escalation ticket": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "RAG retrieve": {
+      "main": [
+        [
+          {
+            "node": "Confident match?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Confident match?": {
+      "main": [
+        [
+          {
+            "node": "Auto answer",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Low-confidence escalation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Auto answer": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Low-confidence escalation": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "tags": []
+}

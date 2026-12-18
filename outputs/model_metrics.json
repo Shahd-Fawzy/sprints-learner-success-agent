@@ -1,0 +1,39 @@
+{
+  "risk_classifier_full_5_weeks": {
+    "f1": 0.8291,
+    "precision": 0.7698,
+    "recall": 0.8981,
+    "true_negative": 163,
+    "false_positive": 29,
+    "false_negative": 11,
+    "true_positive": 97,
+    "threshold": 0.27,
+    "epochs_run": 23,
+    "baseline_logistic_regression_f1": 0.8558
+  },
+  "risk_classifier_early_warning_3_weeks": {
+    "f1": 0.7528,
+    "precision": 0.6258,
+    "recall": 0.9444,
+    "true_negative": 131,
+    "false_positive": 61,
+    "false_negative": 6,
+    "true_positive": 102,
+    "threshold": 0.18,
+    "epochs_run": 27,
+    "baseline_logistic_regression_f1": 0.7729
+  },
+  "lstm_sequence_predictor": {
+    "test_mae_points": 2.97,
+    "test_r2": 0.9003,
+    "pass_fail_f1": 0.9819,
+    "baseline_linear_mae_points": 3.19,
+    "baseline_linear_r2": 0.8905,
+    "epochs_run": 116,
+    "split_sizes": [
+      852,
+      183,
+      183
+    ]
+  }
+}

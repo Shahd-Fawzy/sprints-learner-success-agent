@@ -1,0 +1,1392 @@
+a left join keeps every row from the left table and fills missing matches with null
+use joins in sql to connect learners with grades and support tickets
+a left join keeps every row from the left table and fills missing matches with null
+an inner join returns only rows that match in both tables
+use joins in sql to connect learners with grades and support tickets
+use joins in sql to connect learners with grades and support tickets
+use joins in sql to connect learners with grades and support tickets
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+a left join keeps every row from the left table and fills missing matches with null
+an inner join returns only rows that match in both tables
+use joins in sql to connect learners with grades and support tickets
+window functions such as lag lead and row number compute values across related rows without collapsing them
+having filters groups after aggregation while where filters rows before it
+a left join keeps every row from the left table and fills missing matches with null
+an inner join returns only rows that match in both tables
+an inner join returns only rows that match in both tables
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use joins in sql to connect learners with grades and support tickets
+a left join keeps every row from the left table and fills missing matches with null
+an inner join returns only rows that match in both tables
+a left join keeps every row from the left table and fills missing matches with null
+use joins in sql to connect learners with grades and support tickets
+having filters groups after aggregation while where filters rows before it
+an inner join returns only rows that match in both tables
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+a left join keeps every row from the left table and fills missing matches with null
+a left join keeps every row from the left table and fills missing matches with null
+an inner join returns only rows that match in both tables
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use joins in sql to connect learners with grades and support tickets
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use joins in sql to connect learners with grades and support tickets
+an inner join returns only rows that match in both tables
+a left join keeps every row from the left table and fills missing matches with null
+use joins in sql to connect learners with grades and support tickets
+a left join keeps every row from the left table and fills missing matches with null
+use joins in sql to connect learners with grades and support tickets
+use joins in sql to connect learners with grades and support tickets
+an inner join returns only rows that match in both tables
+an inner join returns only rows that match in both tables
+an inner join returns only rows that match in both tables
+use joins in sql to connect learners with grades and support tickets
+a left join keeps every row from the left table and fills missing matches with null
+a left join keeps every row from the left table and fills missing matches with null
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+a left join keeps every row from the left table and fills missing matches with null
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+an inner join returns only rows that match in both tables
+window functions such as lag lead and row number compute values across related rows without collapsing them
+use joins in sql to connect learners with grades and support tickets
+a left join keeps every row from the left table and fills missing matches with null
+a left join keeps every row from the left table and fills missing matches with null
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+use joins in sql to connect learners with grades and support tickets
+an inner join returns only rows that match in both tables
+a left join keeps every row from the left table and fills missing matches with null
+an inner join returns only rows that match in both tables
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+use joins in sql to connect learners with grades and support tickets
+use joins in sql to connect learners with grades and support tickets
+an inner join returns only rows that match in both tables
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+window functions such as lag lead and row number compute values across related rows without collapsing them
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+a left join keeps every row from the left table and fills missing matches with null
+window functions such as lag lead and row number compute values across related rows without collapsing them
+window functions such as lag lead and row number compute values across related rows without collapsing them
+window functions such as lag lead and row number compute values across related rows without collapsing them
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+having filters groups after aggregation while where filters rows before it
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+window functions such as lag lead and row number compute values across related rows without collapsing them
+window functions such as lag lead and row number compute values across related rows without collapsing them
+use joins in sql to connect learners with grades and support tickets
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+window functions such as lag lead and row number compute values across related rows without collapsing them
+window functions such as lag lead and row number compute values across related rows without collapsing them
+window functions such as lag lead and row number compute values across related rows without collapsing them
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use joins in sql to connect learners with grades and support tickets
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+window functions such as lag lead and row number compute values across related rows without collapsing them
+a left join keeps every row from the left table and fills missing matches with null
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+window functions such as lag lead and row number compute values across related rows without collapsing them
+use joins in sql to connect learners with grades and support tickets
+window functions such as lag lead and row number compute values across related rows without collapsing them
+a left join keeps every row from the left table and fills missing matches with null
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+window functions such as lag lead and row number compute values across related rows without collapsing them
+window functions such as lag lead and row number compute values across related rows without collapsing them
+having filters groups after aggregation while where filters rows before it
+having filters groups after aggregation while where filters rows before it
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+window functions such as lag lead and row number compute values across related rows without collapsing them
+window functions such as lag lead and row number compute values across related rows without collapsing them
+window functions such as lag lead and row number compute values across related rows without collapsing them
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+having filters groups after aggregation while where filters rows before it
+having filters groups after aggregation while where filters rows before it
+use joins in sql to connect learners with grades and support tickets
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+a left join keeps every row from the left table and fills missing matches with null
+an inner join returns only rows that match in both tables
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+having filters groups after aggregation while where filters rows before it
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+an inner join returns only rows that match in both tables
+window functions such as lag lead and row number compute values across related rows without collapsing them
+having filters groups after aggregation while where filters rows before it
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+having filters groups after aggregation while where filters rows before it
+an inner join returns only rows that match in both tables
+a left join keeps every row from the left table and fills missing matches with null
+having filters groups after aggregation while where filters rows before it
+having filters groups after aggregation while where filters rows before it
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+window functions such as lag lead and row number compute values across related rows without collapsing them
+having filters groups after aggregation while where filters rows before it
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+having filters groups after aggregation while where filters rows before it
+window functions such as lag lead and row number compute values across related rows without collapsing them
+an inner join returns only rows that match in both tables
+an inner join returns only rows that match in both tables
+having filters groups after aggregation while where filters rows before it
+a left join keeps every row from the left table and fills missing matches with null
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+having filters groups after aggregation while where filters rows before it
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+an inner join returns only rows that match in both tables
+a left join keeps every row from the left table and fills missing matches with null
+having filters groups after aggregation while where filters rows before it
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+an inner join returns only rows that match in both tables
+having filters groups after aggregation while where filters rows before it
+having filters groups after aggregation while where filters rows before it
+use joins in sql to connect learners with grades and support tickets
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+group by collapses rows into groups and aggregate functions such as count avg and sum summarise each group
+window functions such as lag lead and row number compute values across related rows without collapsing them
+use lag with partition by learner to measure the change in a quiz score from one week to the next
+having filters groups after aggregation while where filters rows before it
+fill them with fillna using a median or a group median or interpolate between observed values
+save your work often
+use isna to find missing values in a pandas dataframe
+matplotlib draws charts from pandas data
+always add a missing flag column before imputation so information about missingness is kept
+always add a missing flag column before imputation so information about missingness is kept
+use isna to find missing values in a pandas dataframe
+fill them with fillna using a median or a group median or interpolate between observed values
+if the problem continues open a support ticket with the error message
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+always add a missing flag column before imputation so information about missingness is kept
+use isna to find missing values in a pandas dataframe
+fill them with fillna using a median or a group median or interpolate between observed values
+fill them with fillna using a median or a group median or interpolate between observed values
+always add a missing flag column before imputation so information about missingness is kept
+use isna to find missing values in a pandas dataframe
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+use isna to find missing values in a pandas dataframe
+always add a missing flag column before imputation so information about missingness is kept
+fill them with fillna using a median or a group median or interpolate between observed values
+combine groupby with transform to add group statistics back to every row
+fill them with fillna using a median or a group median or interpolate between observed values
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+always add a missing flag column before imputation so information about missingness is kept
+use isna to find missing values in a pandas dataframe
+matplotlib draws charts from pandas data
+use isna to find missing values in a pandas dataframe
+always add a missing flag column before imputation so information about missingness is kept
+always add a missing flag column before imputation so information about missingness is kept
+fill them with fillna using a median or a group median or interpolate between observed values
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+use isna to find missing values in a pandas dataframe
+always add a missing flag column before imputation so information about missingness is kept
+save your work often
+fill them with fillna using a median or a group median or interpolate between observed values
+fill them with fillna using a median or a group median or interpolate between observed values
+use isna to find missing values in a pandas dataframe
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+always add a missing flag column before imputation so information about missingness is kept
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+combine groupby with transform to add group statistics back to every row
+fill them with fillna using a median or a group median or interpolate between observed values
+use isna to find missing values in a pandas dataframe
+always add a missing flag column before imputation so information about missingness is kept
+use isna to find missing values in a pandas dataframe
+fill them with fillna using a median or a group median or interpolate between observed values
+matplotlib draws charts from pandas data
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+use isna to find missing values in a pandas dataframe
+always add a missing flag column before imputation so information about missingness is kept
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+use isna to find missing values in a pandas dataframe
+always add a missing flag column before imputation so information about missingness is kept
+fill them with fillna using a median or a group median or interpolate between observed values
+if the problem continues open a support ticket with the error message
+fill them with fillna using a median or a group median or interpolate between observed values
+always add a missing flag column before imputation so information about missingness is kept
+save your work often
+use isna to find missing values in a pandas dataframe
+if the problem continues open a support ticket with the error message
+fill them with fillna using a median or a group median or interpolate between observed values
+combine groupby with transform to add group statistics back to every row
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+combine groupby with transform to add group statistics back to every row
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+always add a missing flag column before imputation so information about missingness is kept
+fill them with fillna using a median or a group median or interpolate between observed values
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+combine groupby with transform to add group statistics back to every row
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+if the problem continues open a support ticket with the error message
+always add a missing flag column before imputation so information about missingness is kept
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+combine groupby with transform to add group statistics back to every row
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+save your work often
+combine groupby with transform to add group statistics back to every row
+matplotlib draws charts from pandas data
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+if the problem continues open a support ticket with the error message
+combine groupby with transform to add group statistics back to every row
+combine groupby with transform to add group statistics back to every row
+if the problem continues open a support ticket with the error message
+use isna to find missing values in a pandas dataframe
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+combine groupby with transform to add group statistics back to every row
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+combine groupby with transform to add group statistics back to every row
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+combine groupby with transform to add group statistics back to every row
+combine groupby with transform to add group statistics back to every row
+combine groupby with transform to add group statistics back to every row
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+combine groupby with transform to add group statistics back to every row
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+matplotlib draws charts from pandas data
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+always add a missing flag column before imputation so information about missingness is kept
+combine groupby with transform to add group statistics back to every row
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+save your work often
+matplotlib draws charts from pandas data
+use isna to find missing values in a pandas dataframe
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+save your work often
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+matplotlib draws charts from pandas data
+fill them with fillna using a median or a group median or interpolate between observed values
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+fill them with fillna using a median or a group median or interpolate between observed values
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+matplotlib draws charts from pandas data
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+matplotlib draws charts from pandas data
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+use isna to find missing values in a pandas dataframe
+fill them with fillna using a median or a group median or interpolate between observed values
+matplotlib draws charts from pandas data
+fill them with fillna using a median or a group median or interpolate between observed values
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+matplotlib draws charts from pandas data
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+matplotlib draws charts from pandas data
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+combine groupby with transform to add group statistics back to every row
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+matplotlib draws charts from pandas data
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+fill them with fillna using a median or a group median or interpolate between observed values
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+matplotlib draws charts from pandas data
+if the problem continues open a support ticket with the error message
+always add a missing flag column before imputation so information about missingness is kept
+matplotlib draws charts from pandas data
+fill them with fillna using a median or a group median or interpolate between observed values
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+matplotlib draws charts from pandas data
+matplotlib draws charts from pandas data
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+use bar charts to compare dropout rates between governorates and line charts for trends over cohort dates
+if the problem continues open a support ticket with the error message
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+matplotlib draws charts from pandas data
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+if the problem continues open a support ticket with the error message
+save your work often
+use isna to find missing values in a pandas dataframe
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+save your work often
+matplotlib draws charts from pandas data
+if the problem continues open a support ticket with the error message
+save your work often
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+if the problem continues open a support ticket with the error message
+matplotlib draws charts from pandas data
+fill them with fillna using a median or a group median or interpolate between observed values
+if the problem continues open a support ticket with the error message
+save your work often
+the groupby method splits a dataframe into groups and applies an aggregation such as mean or count
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+always add a missing flag column before imputation so information about missingness is kept
+use isna to find missing values in a pandas dataframe
+save your work often
+if the problem continues open a support ticket with the error message
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+save your work often
+if the problem continues open a support ticket with the error message
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+always add a missing flag column before imputation so information about missingness is kept
+if the problem continues open a support ticket with the error message
+combine groupby with transform to add group statistics back to every row
+fill them with fillna using a median or a group median or interpolate between observed values
+save your work often
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+save your work often
+combine groupby with transform to add group statistics back to every row
+use isna to find missing values in a pandas dataframe
+if the problem continues open a support ticket with the error message
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+if the problem continues open a support ticket with the error message
+save your work often
+combine groupby with transform to add group statistics back to every row
+fill them with fillna using a median or a group median or interpolate between observed values
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+create a figure and axes plot lines or bars then add a title axis labels and a legend
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+save your work often
+if the problem continues open a support ticket with the error message
+save your work often
+always add a missing flag column before imputation so information about missingness is kept
+fill them with fillna using a median or a group median or interpolate between observed values
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+if the problem continues open a support ticket with the error message
+if the jupyter notebook server keeps crashing restart the kernel clear all outputs and close other notebooks that use a lot of memory
+if the problem continues open a support ticket with the error message
+combine groupby with transform to add group statistics back to every row
+save your work often
+if the problem continues open a support ticket with the error message
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+use dropout and early stopping to reduce overfitting
+use precision recall and the f1 score instead
+create tensors with torch tensor and change their shape with view or reshape
+create tensors with torch tensor and change their shape with view or reshape
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+too large a learning rate makes training unstable and too small makes it slow
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+use dropout and early stopping to reduce overfitting
+recall measures how many high risk learners are found so a low recall means many false negatives
+create tensors with torch tensor and change their shape with view or reshape
+train it with a loss function like binary cross entropy and an optimizer like adam
+create tensors with torch tensor and change their shape with view or reshape
+the learning rate controls the step size
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+create tensors with torch tensor and change their shape with view or reshape
+use precision recall and the f1 score instead
+train it with a loss function like binary cross entropy and an optimizer like adam
+recall measures how many high risk learners are found so a low recall means many false negatives
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+the learning rate controls the step size
+create tensors with torch tensor and change their shape with view or reshape
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+recall measures how many high risk learners are found so a low recall means many false negatives
+use precision recall and the f1 score instead
+create tensors with torch tensor and change their shape with view or reshape
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+create tensors with torch tensor and change their shape with view or reshape
+gradient descent updates model weights by moving a small step against the gradient of the loss
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+a feed forward neural network stacks linear layers with activation functions such as relu
+create tensors with torch tensor and change their shape with view or reshape
+gradient descent updates model weights by moving a small step against the gradient of the loss
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+create tensors with torch tensor and change their shape with view or reshape
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+use precision recall and the f1 score instead
+use dropout and early stopping to reduce overfitting
+recall measures how many high risk learners are found so a low recall means many false negatives
+too large a learning rate makes training unstable and too small makes it slow
+create tensors with torch tensor and change their shape with view or reshape
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+gradient descent updates model weights by moving a small step against the gradient of the loss
+create tensors with torch tensor and change their shape with view or reshape
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+too large a learning rate makes training unstable and too small makes it slow
+recall measures how many high risk learners are found so a low recall means many false negatives
+backpropagation computes the gradients
+gradient descent updates model weights by moving a small step against the gradient of the loss
+the learning rate controls the step size
+too large a learning rate makes training unstable and too small makes it slow
+backpropagation computes the gradients
+backpropagation computes the gradients
+the learning rate controls the step size
+backpropagation computes the gradients
+too large a learning rate makes training unstable and too small makes it slow
+gradient descent updates model weights by moving a small step against the gradient of the loss
+the learning rate controls the step size
+backpropagation computes the gradients
+gradient descent updates model weights by moving a small step against the gradient of the loss
+too large a learning rate makes training unstable and too small makes it slow
+too large a learning rate makes training unstable and too small makes it slow
+the learning rate controls the step size
+train it with a loss function like binary cross entropy and an optimizer like adam
+create tensors with torch tensor and change their shape with view or reshape
+too large a learning rate makes training unstable and too small makes it slow
+too large a learning rate makes training unstable and too small makes it slow
+backpropagation computes the gradients
+the learning rate controls the step size
+gradient descent updates model weights by moving a small step against the gradient of the loss
+backpropagation computes the gradients
+a feed forward neural network stacks linear layers with activation functions such as relu
+gradient descent updates model weights by moving a small step against the gradient of the loss
+the learning rate controls the step size
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+too large a learning rate makes training unstable and too small makes it slow
+use precision recall and the f1 score instead
+the learning rate controls the step size
+gradient descent updates model weights by moving a small step against the gradient of the loss
+accuracy can be misleading when classes are imbalanced
+too large a learning rate makes training unstable and too small makes it slow
+backpropagation computes the gradients
+backpropagation computes the gradients
+recall measures how many high risk learners are found so a low recall means many false negatives
+too large a learning rate makes training unstable and too small makes it slow
+gradient descent updates model weights by moving a small step against the gradient of the loss
+the learning rate controls the step size
+accuracy can be misleading when classes are imbalanced
+use dropout and early stopping to reduce overfitting
+backpropagation computes the gradients
+too large a learning rate makes training unstable and too small makes it slow
+gradient descent updates model weights by moving a small step against the gradient of the loss
+recall measures how many high risk learners are found so a low recall means many false negatives
+the learning rate controls the step size
+backpropagation computes the gradients
+create tensors with torch tensor and change their shape with view or reshape
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+too large a learning rate makes training unstable and too small makes it slow
+the learning rate controls the step size
+gradient descent updates model weights by moving a small step against the gradient of the loss
+train it with a loss function like binary cross entropy and an optimizer like adam
+too large a learning rate makes training unstable and too small makes it slow
+backpropagation computes the gradients
+the learning rate controls the step size
+use dropout and early stopping to reduce overfitting
+gradient descent updates model weights by moving a small step against the gradient of the loss
+the learning rate controls the step size
+backpropagation computes the gradients
+too large a learning rate makes training unstable and too small makes it slow
+train it with a loss function like binary cross entropy and an optimizer like adam
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+gradient descent updates model weights by moving a small step against the gradient of the loss
+the learning rate controls the step size
+backpropagation computes the gradients
+recall measures how many high risk learners are found so a low recall means many false negatives
+train it with a loss function like binary cross entropy and an optimizer like adam
+gradient descent updates model weights by moving a small step against the gradient of the loss
+too large a learning rate makes training unstable and too small makes it slow
+use dropout and early stopping to reduce overfitting
+a feed forward neural network stacks linear layers with activation functions such as relu
+train it with a loss function like binary cross entropy and an optimizer like adam
+use precision recall and the f1 score instead
+the learning rate controls the step size
+train it with a loss function like binary cross entropy and an optimizer like adam
+train it with a loss function like binary cross entropy and an optimizer like adam
+use precision recall and the f1 score instead
+a feed forward neural network stacks linear layers with activation functions such as relu
+use dropout and early stopping to reduce overfitting
+a feed forward neural network stacks linear layers with activation functions such as relu
+create tensors with torch tensor and change their shape with view or reshape
+accuracy can be misleading when classes are imbalanced
+use dropout and early stopping to reduce overfitting
+train it with a loss function like binary cross entropy and an optimizer like adam
+use dropout and early stopping to reduce overfitting
+accuracy can be misleading when classes are imbalanced
+recall measures how many high risk learners are found so a low recall means many false negatives
+a feed forward neural network stacks linear layers with activation functions such as relu
+train it with a loss function like binary cross entropy and an optimizer like adam
+too large a learning rate makes training unstable and too small makes it slow
+train it with a loss function like binary cross entropy and an optimizer like adam
+use dropout and early stopping to reduce overfitting
+train it with a loss function like binary cross entropy and an optimizer like adam
+a feed forward neural network stacks linear layers with activation functions such as relu
+a feed forward neural network stacks linear layers with activation functions such as relu
+use dropout and early stopping to reduce overfitting
+train it with a loss function like binary cross entropy and an optimizer like adam
+too large a learning rate makes training unstable and too small makes it slow
+use dropout and early stopping to reduce overfitting
+create tensors with torch tensor and change their shape with view or reshape
+use dropout and early stopping to reduce overfitting
+a feed forward neural network stacks linear layers with activation functions such as relu
+use dropout and early stopping to reduce overfitting
+train it with a loss function like binary cross entropy and an optimizer like adam
+too large a learning rate makes training unstable and too small makes it slow
+train it with a loss function like binary cross entropy and an optimizer like adam
+use dropout and early stopping to reduce overfitting
+a feed forward neural network stacks linear layers with activation functions such as relu
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+too large a learning rate makes training unstable and too small makes it slow
+use dropout and early stopping to reduce overfitting
+a feed forward neural network stacks linear layers with activation functions such as relu
+a feed forward neural network stacks linear layers with activation functions such as relu
+train it with a loss function like binary cross entropy and an optimizer like adam
+gradient descent updates model weights by moving a small step against the gradient of the loss
+train it with a loss function like binary cross entropy and an optimizer like adam
+a feed forward neural network stacks linear layers with activation functions such as relu
+use dropout and early stopping to reduce overfitting
+use dropout and early stopping to reduce overfitting
+a feed forward neural network stacks linear layers with activation functions such as relu
+use dropout and early stopping to reduce overfitting
+backpropagation computes the gradients
+create tensors with torch tensor and change their shape with view or reshape
+train it with a loss function like binary cross entropy and an optimizer like adam
+gradient descent updates model weights by moving a small step against the gradient of the loss
+train it with a loss function like binary cross entropy and an optimizer like adam
+use dropout and early stopping to reduce overfitting
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+a feed forward neural network stacks linear layers with activation functions such as relu
+accuracy can be misleading when classes are imbalanced
+recall measures how many high risk learners are found so a low recall means many false negatives
+too large a learning rate makes training unstable and too small makes it slow
+a feed forward neural network stacks linear layers with activation functions such as relu
+use precision recall and the f1 score instead
+backpropagation computes the gradients
+create tensors with torch tensor and change their shape with view or reshape
+use precision recall and the f1 score instead
+accuracy can be misleading when classes are imbalanced
+recall measures how many high risk learners are found so a low recall means many false negatives
+a feed forward neural network stacks linear layers with activation functions such as relu
+create tensors with torch tensor and change their shape with view or reshape
+recall measures how many high risk learners are found so a low recall means many false negatives
+accuracy can be misleading when classes are imbalanced
+use precision recall and the f1 score instead
+recall measures how many high risk learners are found so a low recall means many false negatives
+backpropagation computes the gradients
+use precision recall and the f1 score instead
+too large a learning rate makes training unstable and too small makes it slow
+accuracy can be misleading when classes are imbalanced
+a feed forward neural network stacks linear layers with activation functions such as relu
+backpropagation computes the gradients
+use precision recall and the f1 score instead
+accuracy can be misleading when classes are imbalanced
+recall measures how many high risk learners are found so a low recall means many false negatives
+use precision recall and the f1 score instead
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+accuracy can be misleading when classes are imbalanced
+use precision recall and the f1 score instead
+recall measures how many high risk learners are found so a low recall means many false negatives
+accuracy can be misleading when classes are imbalanced
+use dropout and early stopping to reduce overfitting
+a feed forward neural network stacks linear layers with activation functions such as relu
+use precision recall and the f1 score instead
+recall measures how many high risk learners are found so a low recall means many false negatives
+use precision recall and the f1 score instead
+accuracy can be misleading when classes are imbalanced
+recall measures how many high risk learners are found so a low recall means many false negatives
+use precision recall and the f1 score instead
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+accuracy can be misleading when classes are imbalanced
+a feed forward neural network stacks linear layers with activation functions such as relu
+recall measures how many high risk learners are found so a low recall means many false negatives
+use precision recall and the f1 score instead
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+recall measures how many high risk learners are found so a low recall means many false negatives
+train it with a loss function like binary cross entropy and an optimizer like adam
+accuracy can be misleading when classes are imbalanced
+use precision recall and the f1 score instead
+a pytorch tensor is a multi dimensional array that can run on a cpu or gpu and tracks gradients for training
+accuracy can be misleading when classes are imbalanced
+a feed forward neural network stacks linear layers with activation functions such as relu
+use precision recall and the f1 score instead
+backpropagation computes the gradients
+recall measures how many high risk learners are found so a low recall means many false negatives
+accuracy can be misleading when classes are imbalanced
+a feed forward neural network stacks linear layers with activation functions such as relu
+use precision recall and the f1 score instead
+recall measures how many high risk learners are found so a low recall means many false negatives
+use precision recall and the f1 score instead
+it lets the network discard early noise and keep useful information
+a value near zero erases that memory and a value near one keeps it
+the lecture on the forget gate is also recorded in the course portal
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+a value near zero erases that memory and a value near one keeps it
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+a value near zero erases that memory and a value near one keeps it
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+the lecture on the forget gate is also recorded in the course portal
+the lecture on the forget gate is also recorded in the course portal
+it lets the network discard early noise and keep useful information
+the lecture on the forget gate is also recorded in the course portal
+the lecture on the forget gate is also recorded in the course portal
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+it lets the network discard early noise and keep useful information
+a value near zero erases that memory and a value near one keeps it
+the lecture on the forget gate is also recorded in the course portal
+it lets the network discard early noise and keep useful information
+it lets the network discard early noise and keep useful information
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+a value near zero erases that memory and a value near one keeps it
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+it lets the network discard early noise and keep useful information
+the lecture on the forget gate is also recorded in the course portal
+a value near zero erases that memory and a value near one keeps it
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+the lecture on the forget gate is also recorded in the course portal
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+a value near zero erases that memory and a value near one keeps it
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+it lets the network discard early noise and keep useful information
+the lecture on the forget gate is also recorded in the course portal
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+it lets the network discard early noise and keep useful information
+the lecture on the forget gate is also recorded in the course portal
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+a value near zero erases that memory and a value near one keeps it
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+it lets the network discard early noise and keep useful information
+it lets the network discard early noise and keep useful information
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+a value near zero erases that memory and a value near one keeps it
+the lecture on the forget gate is also recorded in the course portal
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the lecture on the forget gate is also recorded in the course portal
+a value near zero erases that memory and a value near one keeps it
+it lets the network discard early noise and keep useful information
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+it lets the network discard early noise and keep useful information
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+the lecture on the forget gate is also recorded in the course portal
+a value near zero erases that memory and a value near one keeps it
+it lets the network discard early noise and keep useful information
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the lecture on the forget gate is also recorded in the course portal
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+the lecture on the forget gate is also recorded in the course portal
+a value near zero erases that memory and a value near one keeps it
+it lets the network discard early noise and keep useful information
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+the lecture on the forget gate is also recorded in the course portal
+a value near zero erases that memory and a value near one keeps it
+the lecture on the forget gate is also recorded in the course portal
+it lets the network discard early noise and keep useful information
+a value near zero erases that memory and a value near one keeps it
+a value near zero erases that memory and a value near one keeps it
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+a value near zero erases that memory and a value near one keeps it
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+a value near zero erases that memory and a value near one keeps it
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+it lets the network discard early noise and keep useful information
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+the lecture on the forget gate is also recorded in the course portal
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+it lets the network discard early noise and keep useful information
+a value near zero erases that memory and a value near one keeps it
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+a value near zero erases that memory and a value near one keeps it
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+it lets the network discard early noise and keep useful information
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+the lecture on the forget gate is also recorded in the course portal
+it lets the network discard early noise and keep useful information
+in a plain recurrent network gradients shrink as they travel back through many time steps so early inputs are forgotten
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+it lets the network discard early noise and keep useful information
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+the lecture on the forget gate is also recorded in the course portal
+it lets the network discard early noise and keep useful information
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+a value near zero erases that memory and a value near one keeps it
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+it lets the network discard early noise and keep useful information
+the lecture on the forget gate is also recorded in the course portal
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the lecture on the forget gate is also recorded in the course portal
+it lets the network discard early noise and keep useful information
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+it lets the network discard early noise and keep useful information
+the lecture on the forget gate is also recorded in the course portal
+a value near zero erases that memory and a value near one keeps it
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+it lets the network discard early noise and keep useful information
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+it lets the network discard early noise and keep useful information
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+a value near zero erases that memory and a value near one keeps it
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+it lets the network discard early noise and keep useful information
+it lets the network discard early noise and keep useful information
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+the forget gate of an lstm outputs a number between zero and one for every cell state value
+together with the cell state it carries a summary of the whole sequence for example five weekly quiz scores
+the hidden state of an lstm is the output passed to the next time step and to the final prediction layer
+the lstm cell state gives gradients an additive path that avoids this vanishing gradient problem
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+words used in similar contexts get similar vectors
+this keeps answers grounded in the curriculum
+fasttext represents a word as the sum of its character n gram vectors
+gensim trains word2vec with the skip gram or cbow method
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+combine it with keyword checks for important messages
+gensim trains word2vec with the skip gram or cbow method
+words used in similar contexts get similar vectors
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+words used in similar contexts get similar vectors
+gensim trains word2vec with the skip gram or cbow method
+an entityruler adds rule based patterns for example course module names
+words used in similar contexts get similar vectors
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+fasttext represents a word as the sum of its character n gram vectors
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+words used in similar contexts get similar vectors
+gensim trains word2vec with the skip gram or cbow method
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+words used in similar contexts get similar vectors
+combine it with keyword checks for important messages
+gensim trains word2vec with the skip gram or cbow method
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+words used in similar contexts get similar vectors
+gensim trains word2vec with the skip gram or cbow method
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+gensim trains word2vec with the skip gram or cbow method
+words used in similar contexts get similar vectors
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+fasttext represents a word as the sum of its character n gram vectors
+gensim trains word2vec with the skip gram or cbow method
+gensim trains word2vec with the skip gram or cbow method
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+words used in similar contexts get similar vectors
+the capstone rag implementation retrieves with embeddings and keyword matching
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+gensim trains word2vec with the skip gram or cbow method
+words used in similar contexts get similar vectors
+words used in similar contexts get similar vectors
+in n8n a webhook node starts a workflow when an http request arrives
+gensim trains word2vec with the skip gram or cbow method
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+gensim trains word2vec with the skip gram or cbow method
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+the capstone rag implementation retrieves with embeddings and keyword matching
+words used in similar contexts get similar vectors
+words used in similar contexts get similar vectors
+words used in similar contexts get similar vectors
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+gensim trains word2vec with the skip gram or cbow method
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+fasttext represents a word as the sum of its character n gram vectors
+words used in similar contexts get similar vectors
+fasttext represents a word as the sum of its character n gram vectors
+fasttext represents a word as the sum of its character n gram vectors
+an entityruler adds rule based patterns for example course module names
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+words used in similar contexts get similar vectors
+fasttext represents a word as the sum of its character n gram vectors
+spacy named entity recognition finds entities such as dates and organisations in text
+fasttext represents a word as the sum of its character n gram vectors
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+in n8n a webhook node starts a workflow when an http request arrives
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+fasttext represents a word as the sum of its character n gram vectors
+fasttext represents a word as the sum of its character n gram vectors
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+fasttext represents a word as the sum of its character n gram vectors
+fasttext represents a word as the sum of its character n gram vectors
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+fasttext represents a word as the sum of its character n gram vectors
+fasttext represents a word as the sum of its character n gram vectors
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+combine it with keyword checks for important messages
+fasttext represents a word as the sum of its character n gram vectors
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+words used in similar contexts get similar vectors
+combine it with keyword checks for important messages
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+fasttext represents a word as the sum of its character n gram vectors
+words used in similar contexts get similar vectors
+the capstone rag implementation retrieves with embeddings and keyword matching
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+fasttext represents a word as the sum of its character n gram vectors
+the capstone rag implementation retrieves with embeddings and keyword matching
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+fasttext represents a word as the sum of its character n gram vectors
+this keeps answers grounded in the curriculum
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+words used in similar contexts get similar vectors
+fasttext represents a word as the sum of its character n gram vectors
+spacy named entity recognition finds entities such as dates and organisations in text
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+gensim trains word2vec with the skip gram or cbow method
+an entityruler adds rule based patterns for example course module names
+spacy named entity recognition finds entities such as dates and organisations in text
+an entityruler adds rule based patterns for example course module names
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+spacy named entity recognition finds entities such as dates and organisations in text
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+words used in similar contexts get similar vectors
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+spacy named entity recognition finds entities such as dates and organisations in text
+in n8n a webhook node starts a workflow when an http request arrives
+spacy named entity recognition finds entities such as dates and organisations in text
+an entityruler adds rule based patterns for example course module names
+words used in similar contexts get similar vectors
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+spacy named entity recognition finds entities such as dates and organisations in text
+an entityruler adds rule based patterns for example course module names
+an entityruler adds rule based patterns for example course module names
+in n8n a webhook node starts a workflow when an http request arrives
+spacy named entity recognition finds entities such as dates and organisations in text
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+gensim trains word2vec with the skip gram or cbow method
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+an entityruler adds rule based patterns for example course module names
+spacy named entity recognition finds entities such as dates and organisations in text
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+words used in similar contexts get similar vectors
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+spacy named entity recognition finds entities such as dates and organisations in text
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+an entityruler adds rule based patterns for example course module names
+fasttext represents a word as the sum of its character n gram vectors
+spacy named entity recognition finds entities such as dates and organisations in text
+an entityruler adds rule based patterns for example course module names
+an entityruler adds rule based patterns for example course module names
+spacy named entity recognition finds entities such as dates and organisations in text
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+spacy named entity recognition finds entities such as dates and organisations in text
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+an entityruler adds rule based patterns for example course module names
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+spacy named entity recognition finds entities such as dates and organisations in text
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+an entityruler adds rule based patterns for example course module names
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+spacy named entity recognition finds entities such as dates and organisations in text
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+an entityruler adds rule based patterns for example course module names
+an entityruler adds rule based patterns for example course module names
+gensim trains word2vec with the skip gram or cbow method
+spacy named entity recognition finds entities such as dates and organisations in text
+an entityruler adds rule based patterns for example course module names
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+an entityruler adds rule based patterns for example course module names
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+combine it with keyword checks for important messages
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+gensim trains word2vec with the skip gram or cbow method
+combine it with keyword checks for important messages
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+spacy named entity recognition finds entities such as dates and organisations in text
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+combine it with keyword checks for important messages
+combine it with keyword checks for important messages
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+words used in similar contexts get similar vectors
+gensim trains word2vec with the skip gram or cbow method
+combine it with keyword checks for important messages
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+combine it with keyword checks for important messages
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+words used in similar contexts get similar vectors
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+combine it with keyword checks for important messages
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+combine it with keyword checks for important messages
+words used in similar contexts get similar vectors
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+an entityruler adds rule based patterns for example course module names
+fasttext represents a word as the sum of its character n gram vectors
+combine it with keyword checks for important messages
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+gensim trains word2vec with the skip gram or cbow method
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+combine it with keyword checks for important messages
+words used in similar contexts get similar vectors
+combine it with keyword checks for important messages
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+combine it with keyword checks for important messages
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+combine it with keyword checks for important messages
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+in n8n a webhook node starts a workflow when an http request arrives
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+in n8n a webhook node starts a workflow when an http request arrives
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+this keeps answers grounded in the curriculum
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+in n8n a webhook node starts a workflow when an http request arrives
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+words used in similar contexts get similar vectors
+in n8n a webhook node starts a workflow when an http request arrives
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+spacy named entity recognition finds entities such as dates and organisations in text
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+in n8n a webhook node starts a workflow when an http request arrives
+words used in similar contexts get similar vectors
+combine it with keyword checks for important messages
+in n8n a webhook node starts a workflow when an http request arrives
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+in n8n a webhook node starts a workflow when an http request arrives
+gensim trains word2vec with the skip gram or cbow method
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+in n8n a webhook node starts a workflow when an http request arrives
+an entityruler adds rule based patterns for example course module names
+in n8n a webhook node starts a workflow when an http request arrives
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+gensim trains word2vec with the skip gram or cbow method
+in n8n a webhook node starts a workflow when an http request arrives
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+words used in similar contexts get similar vectors
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+the capstone rag implementation retrieves with embeddings and keyword matching
+in n8n a webhook node starts a workflow when an http request arrives
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+spacy named entity recognition finds entities such as dates and organisations in text
+textblob returns a sentiment polarity from minus one for very negative to plus one for very positive
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+in n8n a webhook node starts a workflow when an http request arrives
+the capstone rag implementation retrieves with embeddings and keyword matching
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+spacy named entity recognition finds entities such as dates and organisations in text
+in n8n a webhook node starts a workflow when an http request arrives
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+an entityruler adds rule based patterns for example course module names
+spacy named entity recognition finds entities such as dates and organisations in text
+the capstone rag implementation retrieves with embeddings and keyword matching
+this keeps answers grounded in the curriculum
+this keeps answers grounded in the curriculum
+if a workflow fails on the http request node check the url the method the json body and that the service is running then read the execution log for the exact error
+gensim trains word2vec with the skip gram or cbow method
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+the capstone rag implementation retrieves with embeddings and keyword matching
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+the capstone rag implementation retrieves with embeddings and keyword matching
+this keeps answers grounded in the curriculum
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+in n8n a webhook node starts a workflow when an http request arrives
+this keeps answers grounded in the curriculum
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+the capstone rag implementation retrieves with embeddings and keyword matching
+in n8n a webhook node starts a workflow when an http request arrives
+this keeps answers grounded in the curriculum
+the capstone rag implementation retrieves with embeddings and keyword matching
+spacy named entity recognition finds entities such as dates and organisations in text
+in n8n a webhook node starts a workflow when an http request arrives
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+words used in similar contexts get similar vectors
+this keeps answers grounded in the curriculum
+the capstone rag implementation retrieves with embeddings and keyword matching
+because of this it can build a vector for a word it has never seen such as a misspelling and it handles rich word forms better than word2vec
+the capstone rag implementation retrieves with embeddings and keyword matching
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+in n8n a webhook node starts a workflow when an http request arrives
+this keeps answers grounded in the curriculum
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+this keeps answers grounded in the curriculum
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+the capstone rag implementation retrieves with embeddings and keyword matching
+an entityruler adds rule based patterns for example course module names
+this keeps answers grounded in the curriculum
+the capstone rag implementation retrieves with embeddings and keyword matching
+the capstone rag implementation retrieves with embeddings and keyword matching
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+fasttext represents a word as the sum of its character n gram vectors
+word2vec learns a dense vector for every word by predicting a word from its neighbours in a sentence
+this keeps answers grounded in the curriculum
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+it uses a word lexicon so it can miss negative meaning in phrases like thinking of quitting
+the capstone rag implementation retrieves with embeddings and keyword matching
+this keeps answers grounded in the curriculum
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+spacy is faster and more production oriented than nltk and both can be used in the capstone project
+the capstone rag implementation retrieves with embeddings and keyword matching
+an entityruler adds rule based patterns for example course module names
+this keeps answers grounded in the curriculum
+the capstone rag implementation retrieves with embeddings and keyword matching
+retrieval augmented generation first retrieves the most relevant documents for a question and then uses them to write the answer
+an entityruler adds rule based patterns for example course module names
+spacy named entity recognition finds entities such as dates and organisations in text
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+technical problems such as internet or power outages should be reported in a support ticket
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+late submissions are accepted for 48 hours with a penalty
+technical problems such as internet or power outages should be reported in a support ticket
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+late submissions are accepted for 48 hours with a penalty
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+technical problems such as internet or power outages should be reported in a support ticket
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+late submissions are accepted for 48 hours with a penalty
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+technical problems such as internet or power outages should be reported in a support ticket
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+if a lecture recording is cut off report it in a ticket
+technical problems such as internet or power outages should be reported in a support ticket
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+late submissions are accepted for 48 hours with a penalty
+learners who miss two weeks in a row are contacted by the learner success team
+technical problems such as internet or power outages should be reported in a support ticket
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+late submissions are accepted for 48 hours with a penalty
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+learners who feel overwhelmed are connected to a human mentor
+late submissions are accepted for 48 hours with a penalty
+technical problems such as internet or power outages should be reported in a support ticket
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+technical problems such as internet or power outages should be reported in a support ticket
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+technical problems such as internet or power outages should be reported in a support ticket
+technical problems such as internet or power outages should be reported in a support ticket
+late submissions are accepted for 48 hours with a penalty
+late submissions are accepted for 48 hours with a penalty
+the learner success team replies within one working day
+if a lecture recording is cut off report it in a ticket
+technical problems such as internet or power outages should be reported in a support ticket
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+learners who feel overwhelmed are connected to a human mentor
+technical problems such as internet or power outages should be reported in a support ticket
+late submissions are accepted for 48 hours with a penalty
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+every live session is recorded and published in the portal within 24 hours
+late submissions are accepted for 48 hours with a penalty
+technical problems such as internet or power outages should be reported in a support ticket
+every live session is recorded and published in the portal within 24 hours
+learners who feel overwhelmed are connected to a human mentor
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+technical problems such as internet or power outages should be reported in a support ticket
+the learner success team replies within one working day
+late submissions are accepted for 48 hours with a penalty
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+late submissions are accepted for 48 hours with a penalty
+the learner success team replies within one working day
+late submissions are accepted for 48 hours with a penalty
+learners who feel overwhelmed are connected to a human mentor
+technical problems such as internet or power outages should be reported in a support ticket
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+if a lecture recording is cut off report it in a ticket
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+the learner success team replies within one working day
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+late submissions are accepted for 48 hours with a penalty
+the learner success team replies within one working day
+if a lecture recording is cut off report it in a ticket
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+learners who feel overwhelmed are connected to a human mentor
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+the learner success team replies within one working day
+the learner success team replies within one working day
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+the learner success team replies within one working day
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+the learner success team replies within one working day
+the learner success team replies within one working day
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+the learner success team replies within one working day
+technical problems such as internet or power outages should be reported in a support ticket
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+the learner success team replies within one working day
+technical problems such as internet or power outages should be reported in a support ticket
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+learners who miss two weeks in a row are contacted by the learner success team
+learners who feel overwhelmed are connected to a human mentor
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+the learner success team replies within one working day
+learners who feel overwhelmed are connected to a human mentor
+the learner success team replies within one working day
+late submissions are accepted for 48 hours with a penalty
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+if a lecture recording is cut off report it in a ticket
+the learner success team replies within one working day
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+late submissions are accepted for 48 hours with a penalty
+quiz grades appear within 24 hours
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+learners who feel overwhelmed are connected to a human mentor
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+quiz grades appear within 24 hours
+late submissions are accepted for 48 hours with a penalty
+every live session is recorded and published in the portal within 24 hours
+quiz grades appear within 24 hours
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+quiz grades appear within 24 hours
+quiz grades appear within 24 hours
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+the learner success team replies within one working day
+quiz grades appear within 24 hours
+quiz grades appear within 24 hours
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+quiz grades appear within 24 hours
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+quiz grades appear within 24 hours
+learners who feel overwhelmed are connected to a human mentor
+the learner success team replies within one working day
+learners who miss two weeks in a row are contacted by the learner success team
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+quiz grades appear within 24 hours
+if a lecture recording is cut off report it in a ticket
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+quiz grades appear within 24 hours
+submit assignments through the assignments tab of the learning portal using the submission link under each module
+quiz grades appear within 24 hours
+learners who feel overwhelmed are connected to a human mentor
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+learners who miss two weeks in a row are contacted by the learner success team
+quiz grades appear within 24 hours
+the learner success team replies within one working day
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+quiz grades appear within 24 hours
+if a lecture recording is cut off report it in a ticket
+quiz grades appear within 24 hours
+every live session is recorded and published in the portal within 24 hours
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+quiz grades appear within 24 hours
+if a lecture recording is cut off report it in a ticket
+every live session is recorded and published in the portal within 24 hours
+every live session is recorded and published in the portal within 24 hours
+learners who miss two weeks in a row are contacted by the learner success team
+learners who miss two weeks in a row are contacted by the learner success team
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+learners who miss two weeks in a row are contacted by the learner success team
+every live session is recorded and published in the portal within 24 hours
+the learner success team replies within one working day
+if a lecture recording is cut off report it in a ticket
+late submissions are accepted for 48 hours with a penalty
+if a lecture recording is cut off report it in a ticket
+learners who miss two weeks in a row are contacted by the learner success team
+every live session is recorded and published in the portal within 24 hours
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+if a lecture recording is cut off report it in a ticket
+every live session is recorded and published in the portal within 24 hours
+learners who miss two weeks in a row are contacted by the learner success team
+late submissions are accepted for 48 hours with a penalty
+quiz grades appear within 24 hours
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+if a lecture recording is cut off report it in a ticket
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+learners who miss two weeks in a row are contacted by the learner success team
+every live session is recorded and published in the portal within 24 hours
+learners who miss two weeks in a row are contacted by the learner success team
+every live session is recorded and published in the portal within 24 hours
+the learner success team replies within one working day
+if a lecture recording is cut off report it in a ticket
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+every live session is recorded and published in the portal within 24 hours
+learners who miss two weeks in a row are contacted by the learner success team
+if a lecture recording is cut off report it in a ticket
+every live session is recorded and published in the portal within 24 hours
+technical problems such as internet or power outages should be reported in a support ticket
+technical problems such as internet or power outages should be reported in a support ticket
+if a lecture recording is cut off report it in a ticket
+every live session is recorded and published in the portal within 24 hours
+learners who miss two weeks in a row are contacted by the learner success team
+if a lecture recording is cut off report it in a ticket
+learners who miss two weeks in a row are contacted by the learner success team
+every live session is recorded and published in the portal within 24 hours
+every live session is recorded and published in the portal within 24 hours
+if a lecture recording is cut off report it in a ticket
+the learner success team replies within one working day
+every live session is recorded and published in the portal within 24 hours
+learners who miss two weeks in a row are contacted by the learner success team
+every live session is recorded and published in the portal within 24 hours
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+if a lecture recording is cut off report it in a ticket
+learners who miss two weeks in a row are contacted by the learner success team
+learners who feel overwhelmed are connected to a human mentor
+every live session is recorded and published in the portal within 24 hours
+learners who miss two weeks in a row are contacted by the learner success team
+if a lecture recording is cut off report it in a ticket
+if a lecture recording is cut off report it in a ticket
+learners who miss two weeks in a row are contacted by the learner success team
+every live session is recorded and published in the portal within 24 hours
+if a lecture recording is cut off report it in a ticket
+learners who miss two weeks in a row are contacted by the learner success team
+learners who feel overwhelmed are connected to a human mentor
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+the learner success team replies within one working day
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+learners who feel overwhelmed are connected to a human mentor
+learners who feel overwhelmed are connected to a human mentor
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+learners who feel overwhelmed are connected to a human mentor
+the learner success team replies within one working day
+late submissions are accepted for 48 hours with a penalty
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+learners who feel overwhelmed are connected to a human mentor
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+learners who feel overwhelmed are connected to a human mentor
+every live session is recorded and published in the portal within 24 hours
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+to ask for an extension on the capstone or an assignment open a support ticket at least 48 hours before the deadline and explain the reason
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+learners who feel overwhelmed are connected to a human mentor
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+learners who feel overwhelmed are connected to a human mentor
+technical problems such as internet or power outages should be reported in a support ticket
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+the learner success team replies within one working day
+learners who feel overwhelmed are connected to a human mentor
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+learners who miss two weeks in a row are contacted by the learner success team
+technical problems such as internet or power outages should be reported in a support ticket
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+learners who feel overwhelmed are connected to a human mentor
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+quiz grades appear within 24 hours
+the learner success team replies within one working day
+learners who feel overwhelmed are connected to a human mentor
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+final project grades are released seven days after the capstone demo day and are shown in the learning portal
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks
+learners who feel overwhelmed are connected to a human mentor
+learners who feel overwhelmed are connected to a human mentor
+learners who feel overwhelmed are connected to a human mentor
+every live session is recorded and published in the portal within 24 hours
+if the pace feels too fast book a support session with a teaching assistant review the recorded lectures and use the practice notebooks

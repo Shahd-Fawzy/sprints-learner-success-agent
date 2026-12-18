@@ -1,0 +1,35 @@
+{
+  "high_risk_probability_threshold": 0.27,
+  "routing": {
+    "negative_polarity_threshold": -0.1,
+    "minimum_retrieval_score": 0.35,
+    "top_k_documents": 2
+  },
+  "latency_budget_seconds": 3.5,
+  "cluster_actions": {
+    "Steady performers": "auto-answer queries; no outreach",
+    "Wobbling learners": "proactive teaching-assistant check-in within 3 days",
+    "Disengaging learners": "mentor outreach within 24 hours"
+  },
+  "clusters": {
+    "Disengaging learners": {
+      "dropout_rate": 0.893
+    },
+    "Steady performers": {
+      "dropout_rate": 0.0
+    },
+    "Wobbling learners": {
+      "dropout_rate": 0.202
+    }
+  },
+  "classifier_test_metrics": {
+    "f1": 0.8291,
+    "precision": 0.7698,
+    "recall": 0.8981
+  },
+  "latent_space_separation": {
+    "label_silhouette": 0.376,
+    "straight_line_accuracy": 0.88,
+    "d_prime_pc1": 2.24
+  }
+}

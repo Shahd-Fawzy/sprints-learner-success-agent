@@ -1,0 +1,6 @@
+module_name,tickets,average_polarity,negative_tickets
+NLP & Generative AI,884,0.109,188
+pandas & Matplotlib,398,0.1,87
+Machine Learning with PyTorch,262,0.103,61
+Deep Learning and LSTM,121,0.072,29
+SQL & Data Analytics,109,0.141,23
